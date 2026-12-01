@@ -41,7 +41,7 @@ team management, and operational procedures.
 
 | Project | Status |
 |---|---|
-| SOC Alert Investigation | Planned |
+| [SOC Alert Investigation — TryHackMe](./SOC-Fundamentals/README.md) | Completed |
 | Phishing Email Analysis | Planned |
 | SIEM Log Analysis | Planned |
 | SQL Security Investigation | Planned |
